@@ -1,0 +1,17 @@
+{
+  "baseline_date": "2026-05-23",
+  "strategies": {
+    "ReAct": {
+      "accuracy": 1.0,
+      "95%CI": [ 0.9, 1.0 ]
+    },
+    "Self-Consistency": {
+      "accuracy": 1.0,
+      "95%CI": [ 0.9, 1.0 ]
+    },
+    "Plan-and-Execute": {
+      "accuracy": 1.0,
+      "95%CI": [ 0.9, 1.0 ]
+    }
+  }
+}

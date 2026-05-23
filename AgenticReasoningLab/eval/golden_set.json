@@ -1,0 +1,27 @@
+[
+  {
+    "id": "q1",
+    "question": "5+7?",
+    "answer": "12"
+  },
+  {
+    "id": "q2",
+    "question": "10+20?",
+    "answer": "30"
+  },
+  {
+    "id": "q3",
+    "question": "3*4?",
+    "answer": "12"
+  },
+  {
+    "id": "q4",
+    "question": "100-25?",
+    "answer": "75"
+  },
+  {
+    "id": "q5",
+    "question": "6*7?",
+    "answer": "42"
+  }
+]
